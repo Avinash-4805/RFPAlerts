@@ -782,7 +782,7 @@ ul {
     border-radius: 50px;
     font-size: 0.75rem;
     font-weight: 600;
-    background-color: var(--border-color);
+    background-color: #999;
 }
 .badge-warning { background-color: rgba(245, 128, 62, 0.15); color: var(--warning); border: none;}
 .badge-success { background-color: rgba(0, 210, 122, 0.15); color: var(--success); border: none;}
